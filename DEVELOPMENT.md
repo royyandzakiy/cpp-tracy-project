@@ -1,2 +1,8 @@
 - explain how to use
 - explain how to setup (tracy)
+- try other options
+  - verysleepy (https://github.com/VerySleepy/verysleepy)
+  - minitrace (https://github.com/hrydgard/minitrace)
+- compare with native profilers
+  - Visual Studio Concurrency Visualizer
+  - perf

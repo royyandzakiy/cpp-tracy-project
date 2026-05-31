@@ -33,9 +33,9 @@ void func() {
 
 ## Screenshots & Success Run
 
-- Using TracyPlot to draw the sinewave in realtime
+- Using `ZoneScoped` with no name, will just show the function name, or in this case a lambda (nice for quick prototyping)
 
-![alt text](docs/image.png)
+![alt text](docs/image-3.png)
 
 - Showing HeavyProcessing as a red colored box (duration of this is randomized)
 
@@ -45,9 +45,9 @@ void func() {
 
 ![alt text](docs/image-2.png)
 
-- Using ZoneScoped with no name, will just show the function name, or in this case a lambda
+- Using TracyPlot to draw the sinewave in realtime
 
-![alt text](docs/image-3.png)
+![alt text](docs/image.png)
 
 - POV of console
 
@@ -74,4 +74,6 @@ Done.
 
 ## Reference
 
-https://www.youtube.com/watch?v=ghXk3Bk5F2U&t=45s
+Here resource(s) I recommend to learn about it
+
+[![Watch the video](https://img.youtube.com/vi/ghXk3Bk5F2U/0.jpg)](https://youtu.be/ghXk3Bk5F2U)
